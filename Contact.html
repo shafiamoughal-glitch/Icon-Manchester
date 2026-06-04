@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Icon Manchester</title>
+
+<style>
+    :root {
+        --primary-yellow: #f1c40f;
+        --nav-purple: #6a0dad;
+        --text-white: #ffffff;
+        --bg-dark: #121212;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: var(--bg-dark);
+        color: var(--text-white);
+    }
+
+    /* Navigation */
+    nav {
+        background-color: var(--nav-purple);
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        color: var(--primary-yellow);
+        font-size: 28px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        color: var(--text-white);
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    nav ul li a:hover {
+        color: var(--primary-yellow);
+    }
+
+    /* Contact Section */
+    .contact {
+        min-height: 100vh;
+        padding: 80px 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact-container {
+        width: 100%;
+        max-width: 700px;
+        background-color: #1f1f1f;
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    .contact-container h1 {
+        color: var(--primary-yellow);
+        text-align: center;
+        margin-bottom: 15px;
+        font-size: 42px;
+    }
+
+    .contact-container p {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #ddd;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 150px;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+        background-color: var(--primary-yellow);
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    button:hover {
+        background-color: #ffd43b;
+    }
+
+    .contact-info {
+        margin-top: 30px;
+        text-align: center;
+        line-height: 1.8;
+    }
+
+    .contact-info h3 {
+        color: var(--primary-yellow);
+        margin-bottom: 10px;
+    }
+
+    footer {
+        background-color: var(--nav-purple);
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav ul {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .contact-container {
+            padding: 25px;
+        }
+
+        .contact-container h1 {
+            font-size: 32px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">👕 Icon Manchester</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact">
+
+    <div class="contact-container">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Have a question about our products or your order?
+            We'd love to hear from you.
+        </p>
+
+        <form onsubmit="sendMessage(event)">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <div class="contact-info">
+            <h3>Icon Manchester</h3>
+            <p>
+                📍 Manchester, United Kingdom<br>
+                📧 info@iconmanchester.com<br>
+                📞 +44 161 123 4567
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Icon Manchester. All Rights Reserved.</p>
+</footer>
+
+<script>
+function sendMessage(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+
+    alert(
+        "Thank you, " +
+        name +
+        "! Your message has been received. We will contact you soon."
+    );
+
+    document.querySelector("form").reset();
+}
+</script>
+
+</body>
+</html>

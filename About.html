@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Icon Manchester</title>
+
+<style>
+    :root {
+        --primary-yellow: #f1c40f;
+        --nav-purple: #6a0dad;
+        --text-white: #ffffff;
+        --bg-dark: #121212;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: var(--bg-dark);
+        color: var(--text-white);
+        line-height: 1.6;
+    }
+
+    /* Navigation */
+    nav {
+        background-color: var(--nav-purple);
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        color: var(--primary-yellow);
+        font-size: 28px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        color: var(--text-white);
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    nav ul li a:hover {
+        color: var(--primary-yellow);
+    }
+
+    /* About Section */
+    .about {
+        max-width: 1200px;
+        margin: auto;
+        padding: 80px 30px;
+        text-align: center;
+    }
+
+    .about h1 {
+        color: var(--primary-yellow);
+        font-size: 52px;
+        margin-bottom: 20px;
+    }
+
+    .about-intro {
+        font-size: 22px;
+        margin-bottom: 50px;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 900px;
+        border-radius: 16px;
+        margin-bottom: 40px;
+    }
+
+    .about-content {
+        max-width: 900px;
+        margin: auto;
+        text-align: left;
+        font-size: 18px;
+    }
+
+    .about-content h2 {
+        color: var(--primary-yellow);
+        margin: 30px 0 15px;
+    }
+
+    .about-content p {
+        margin-bottom: 20px;
+    }
+
+    /* Values Section */
+    .values {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        margin-top: 50px;
+    }
+
+    .value-card {
+        background-color: #1f1f1f;
+        padding: 25px;
+        border-radius: 12px;
+        text-align: center;
+    }
+
+    .value-card h3 {
+        color: var(--primary-yellow);
+        margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+        background-color: var(--nav-purple);
+        text-align: center;
+        padding: 20px;
+        margin-top: 60px;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav ul {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .about h1 {
+            font-size: 38px;
+        }
+
+        .about-intro {
+            font-size: 18px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">👕 Icon Manchester</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="about">
+
+    <h1>About Icon Manchester</h1>
+
+    <p class="about-intro">
+        Inspired by Manchester's creativity, music, and street culture,
+        Icon Manchester delivers premium streetwear for people who want
+        to stand out and represent their city with pride.
+    </p>
+
+    <img
+        src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1600&auto=format&fit=crop"
+        alt="Manchester Streetwear Fashion"
+        class="about-image"
+    >
+
+    <div class="about-content">
+
+        <h2>Our Story</h2>
+
+        <p>
+            Icon Manchester was created with one goal: to combine
+            authentic Manchester culture with modern streetwear fashion.
+            From the city's music heritage to its vibrant urban lifestyle,
+            every collection reflects the energy and individuality of
+            Manchester.
+        </p>
+
+        <p>
+            We believe clothing should be more than just something you wear.
+            It should represent who you are, where you're from, and what
+            inspires you.
+        </p>
+
+        <h2>Our Mission</h2>
+
+        <p>
+            To create stylish, comfortable, and high-quality streetwear
+            that allows people to express themselves while celebrating
+            the spirit of Manchester.
+        </p>
+
+        <div class="values">
+
+            <div class="value-card">
+                <h3>🔥 Quality</h3>
+                <p>
+                    Premium materials and attention to detail in every item.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <h3>⚡ Style</h3>
+                <p>
+                    Modern streetwear designs inspired by urban culture.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <h3>🏙️ Manchester Pride</h3>
+                <p>
+                    Celebrating the city that inspires everything we create.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Icon Manchester. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

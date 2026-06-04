@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Icon Manchester | Collection</title>
+
+<style>
+    :root {
+        --primary-yellow: #f1c40f;
+        --nav-purple: #6a0dad;
+        --text-white: #ffffff;
+        --bg-dark: #121212;
+        --card-bg: #1e1e1e;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: var(--bg-dark);
+        color: var(--text-white);
+    }
+
+    /* Navigation */
+    nav {
+        background-color: var(--nav-purple);
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        color: var(--primary-yellow);
+        font-size: 28px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        color: var(--text-white);
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+        color: var(--primary-yellow);
+    }
+
+    /* Collection Header */
+    .collection-header {
+        text-align: center;
+        padding: 60px 20px 30px;
+    }
+
+    .collection-header h1 {
+        color: var(--primary-yellow);
+        font-size: 48px;
+        margin-bottom: 15px;
+    }
+
+    .collection-header p {
+        font-size: 20px;
+        color: #ddd;
+    }
+
+    /* Collection Grid */
+    .collection-container {
+        max-width: 1300px;
+        margin: auto;
+        padding: 40px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+
+    .product-card {
+        background: var(--card-bg);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: 0.3s ease;
+        text-align: center;
+    }
+
+    .product-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+    }
+
+    .product-info {
+        padding: 20px;
+    }
+
+    .product-info h3 {
+        color: var(--primary-yellow);
+        margin-bottom: 10px;
+    }
+
+    .product-info p {
+        margin-bottom: 15px;
+        color: #ccc;
+    }
+
+    .price {
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    button {
+        padding: 12px 22px;
+        font-size: 16px;
+        background-color: var(--primary-yellow);
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    button:hover {
+        background-color: #ffd43b;
+    }
+
+    footer {
+        text-align: center;
+        padding: 30px;
+        margin-top: 40px;
+        background: #181818;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav ul {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .collection-header h1 {
+            font-size: 36px;
+        }
+
+        .collection-header p {
+            font-size: 18px;
+        }
+
+        .collection-container {
+            padding: 20px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">👕 Icon Manchester</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="collection.html" class="active">Collection</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="collection-header">
+    <h1>Our Collection</h1>
+    <p>Discover premium Manchester-inspired streetwear.</p>
+</section>
+
+<section class="collection-container">
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=1200&auto=format&fit=crop" alt="Oversized Hoodie">
+        <div class="product-info">
+            <h3>Oversized Hoodie</h3>
+            <p>Comfortable heavyweight hoodie with Icon branding.</p>
+            <div class="price">£49.99</div>
+            <button onclick="addToCart('Oversized Hoodie')">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop" alt="Logo T-Shirt">
+        <div class="product-info">
+            <h3>Classic Logo T-Shirt</h3>
+            <p>Minimalist streetwear essential for everyday wear.</p>
+            <div class="price">£24.99</div>
+            <button onclick="addToCart('Classic Logo T-Shirt')">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop" alt="Tracksuit">
+        <div class="product-info">
+            <h3>Manchester Tracksuit</h3>
+            <p>Urban-inspired tracksuit designed for style and comfort.</p>
+            <div class="price">£69.99</div>
+            <button onclick="addToCart('Manchester Tracksuit')">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200&auto=format&fit=crop" alt="Street Jacket">
+        <div class="product-info">
+            <h3>Premium Street Jacket</h3>
+            <p>Modern jacket with premium materials and finish.</p>
+            <div class="price">£79.99</div>
+            <button onclick="addToCart('Premium Street Jacket')">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?q=80&w=1200&auto=format&fit=crop" alt="Icon Cap">
+        <div class="product-info">
+            <h3>Icon Cap</h3>
+            <p>Signature embroidered cap for everyday street style.</p>
+            <div class="price">£19.99</div>
+            <button onclick="addToCart('Icon Cap')">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop" alt="Cargo Pants">
+        <div class="product-info">
+            <h3>Urban Cargo Pants</h3>
+            <p>Functional streetwear cargo pants with modern fit.</p>
+            <div class="price">£44.99</div>
+            <button onclick="addToCart('Urban Cargo Pants')">Add to Cart</button>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2025 Icon Manchester. All Rights Reserved.</p>
+</footer>
+
+<script>
+function addToCart(product) {
+    alert(product + " added to cart!");
+}
+</script>
+
+</body>
+</html>

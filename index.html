@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width device width, initial scale 1.0">
+<title>Icon Manchester</title>
+
+<style>
+    :root {
+        --primary-yellow: #f1c40f;
+        --nav-purple: #6a0dad;
+        --text-white: #ffffff;
+        --bg-dark: #121212;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: var(--bg-dark);
+        color: var(--text-white);
+    }
+
+    /* Navigation */
+    nav {
+        background-color: var(--nav-purple);
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        color: var(--primary-yellow);
+        font-size: 28px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        color: var(--text-white);
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    nav ul li a:hover {
+        color: var(--primary-yellow);
+    }
+
+    /* Hero Section */
+    .hero {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 40px;
+        background-color: #121212;
+    }
+
+    /* Clothing Image */
+    .hero-image {
+        width: 100%;
+        max-width: 900px;
+        height: auto;
+        border-radius: 16px;
+        margin-bottom: 30px;
+        object-fit: cover;
+    }
+
+    .hero-content h1 {
+        font-size: 52px;
+        color: var(--primary-yellow);
+        margin-bottom: 15px;
+    }
+
+    .hero-content p {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    button {
+        padding: 14px 25px;
+        font-size: 18px;
+        background-color: var(--primary-yellow);
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    button:hover {
+        background-color: #ffd43b;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav ul {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 36px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+        }
+
+        .hero-image {
+            width: 95%;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">👕 Icon Manchester</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <!-- Clothing Picture -->
+    <img 
+        src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1600&auto=format&fit=crop"
+        alt="Manchester Streetwear"
+        class="hero-image"
+    >
+
+    <div class="hero-content">
+        <h1>Wear Manchester Style</h1>
+        <p>Premium streetwear inspired by Manchester culture.</p>
+
+        <button onclick="showProduct()">
+            View Featured Item
+        </button>
+    </div>
+
+</section>
+
+<script>
+function showProduct() {
+    const products = [
+        "👕 Oversized Hoodie - Size S, M, L, XL",
+        "🔥 Classic Logo T-Shirt - Size S, M, L, XL",
+        "⚡ Manchester Tracksuit - Size S, M, L, XL",
+        "🧥 Premium Street Jacket - Size M, L, XL",
+        "🧢 Icon Cap - One Size"
+    ];
+
+    let item = Math.floor(Math.random() * products.length);
+    alert(products[item]);
+}
+</script>
+
+</body>
+</html>

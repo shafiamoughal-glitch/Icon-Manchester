@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Icon Manchester Shop</title>
+
+<style>
+    :root {
+        --yellow: #ffd60a;
+        --purple: #6a0dad;
+        --pink: #ff4fd8;
+        --blue: #00c2ff;
+        --white: #ffffff;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #6a0dad, #ff4fd8, #00c2ff);
+        color: white;
+    }
+
+    /* NAVBAR */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        background: rgba(0,0,0,0.4);
+        backdrop-filter: blur(10px);
+    }
+
+    .logo {
+        font-size: 30px;
+        font-weight: bold;
+        color: var(--yellow);
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: var(--yellow);
+    }
+
+    /* HERO */
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+        color: var(--yellow);
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 22px;
+    }
+
+    /* SHOP SECTION */
+    .shop-container {
+        width: 90%;
+        max-width: 1300px;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+    }
+
+    .product-card {
+        background: rgba(255,255,255,0.15);
+        border-radius: 20px;
+        overflow: hidden;
+        backdrop-filter: blur(8px);
+        transition: 0.3s;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .product-card:hover {
+        transform: translateY(-10px);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+    }
+
+    .product-info {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .product-info h2 {
+        color: var(--yellow);
+        margin-bottom: 10px;
+    }
+
+    .price {
+        font-size: 24px;
+        font-weight: bold;
+        margin: 15px 0;
+    }
+
+    .buy-btn {
+        padding: 12px 24px;
+        border: none;
+        border-radius: 8px;
+        background: var(--yellow);
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .buy-btn:hover {
+        background: white;
+        transform: scale(1.05);
+    }
+
+    footer {
+        text-align: center;
+        padding: 30px;
+        margin-top: 40px;
+        background: rgba(0,0,0,0.4);
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+
+        nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav ul {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">👕 Icon Manchester</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Collection</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Manchester Streetwear</h1>
+    <p>Premium fashion inspired by Manchester culture.</p>
+</section>
+
+<!-- SHOP -->
+<section class="shop-container">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=1200&auto=format&fit=crop" alt="Hoodie">
+
+        <div class="product-info">
+            <h2>Oversized Hoodie</h2>
+            <p>Premium embroidered street hoodie.</p>
+            <div class="price">£49.99</div>
+
+            <button class="buy-btn" onclick="buyItem('Oversized Hoodie')">
+                Buy Now
+            </button>
+        </div>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop" alt="T-Shirt">
+
+        <div class="product-info">
+            <h2>Classic Logo Tee</h2>
+            <p>Simple and stylish everyday tee.</p>
+            <div class="price">£24.99</div>
+
+            <button class="buy-btn" onclick="buyItem('Classic Logo Tee')">
+                Buy Now
+            </button>
+        </div>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop" alt="Tracksuit">
+
+        <div class="product-info">
+            <h2>Manchester Tracksuit</h2>
+            <p>Comfortable modern streetwear fit.</p>
+            <div class="price">£69.99</div>
+
+            <button class="buy-btn" onclick="buyItem('Manchester Tracksuit')">
+                Buy Now
+            </button>
+        </div>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200&auto=format&fit=crop" alt="Jacket">
+
+        <div class="product-info">
+            <h2>Street Jacket</h2>
+            <p>Built for Manchester weather.</p>
+            <div class="price">£84.99</div>
+
+            <button class="buy-btn" onclick="buyItem('Street Jacket')">
+                Buy Now
+            </button>
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Icon Manchester</p>
+</footer>
+
+<script>
+
+function buyItem(product) {
+    alert("🛒 Added to cart: " + product);
+}
+
+</script>
+
+</body>
+</html>
